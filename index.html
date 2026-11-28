@@ -2,80 +2,110 @@
 <html lang="no">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> Rebekkas ❤️ Julekalender</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#0f2a1d">
+    <title>Rebekkas ❤️ Julekalender</title>
     <style>
+        * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+        html, body { margin: 0; height: 100%; background: #0f2a1d; }
         body {
-            margin: 0;
-            padding: 0;
-            height: 100vh;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            background: url('https://images.unsplash.com/photo-1543589077-47d81606c1bf?auto=format&fit=crop&w=1920&q=80') no-repeat center center fixed;
-            background-size: cover;
-            color: white;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            min-height: 100vh;
+            display: flex; align-items: center; justify-content: center;
+            padding: calc(env(safe-area-inset-top) + 20px) 20px calc(env(safe-area-inset-bottom) + 20px);
+            background: radial-gradient(ellipse at top, #1d4a33 0%, #0f2a1d 60%) fixed;
+            color: #fff8ee;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
             text-align: center;
-            text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
         }
-        .container {
-            background: rgba(0, 0, 0, 0.5);
-            padding: 40px;
-            border-radius: 15px;
-            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
-            backdrop-filter: blur(4px);
-            border: 1px solid rgba(255, 255, 255, 0.18);
-            max-width: 600px;
-            margin: 20px;
+        #sno { position: fixed; inset: 0; pointer-events: none; z-index: 0; }
+        .kort {
+            position: relative; z-index: 1;
+            background: rgba(0, 0, 0, .35);
+            border: 1px solid rgba(243, 201, 105, .35);
+            border-radius: 20px;
+            padding: 36px 28px;
+            max-width: 520px; width: 100%;
+            box-shadow: 0 10px 40px rgba(0,0,0,.4);
+            backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px);
         }
-        h1 {
-            font-size: 2.5rem;
-            margin-bottom: 10px;
-            color: #ff6b6b;
+        .tre { font-size: 3.5rem; line-height: 1; }
+        h1 { color: #f3c969; font-size: 2rem; margin: 12px 0 8px; }
+        p { font-size: 1.1rem; line-height: 1.5; margin: 0 0 14px; opacity: .92; }
+        .liten { font-size: .9rem; opacity: .65; }
+        #nedtelling {
+            display: inline-block; margin: 6px 0 22px;
+            font-size: 1.5rem; font-weight: 700; color: #f3c969;
+            background: rgba(255,255,255,.08); padding: 12px 20px; border-radius: 12px;
         }
-        p {
-            font-size: 1.2rem;
-            margin-bottom: 20px;
+        #las {
+            font: inherit; font-size: 1.05rem; font-weight: 600; cursor: pointer;
+            background: linear-gradient(145deg, #b3202a, #8a1820); color: #fff8ee;
+            border: 2px solid rgba(243, 201, 105, .55); border-radius: 14px;
+            padding: 14px 22px;
+            box-shadow: 0 4px 12px rgba(0,0,0,.35);
         }
-        #countdown {
-            font-size: 2rem;
-            font-weight: bold;
-            color: #f8c291;
-            background: rgba(255, 255, 255, 0.1);
-            padding: 15px 25px;
-            border-radius: 10px;
-            display: inline-block;
+        #las:active { transform: scale(.97); }
+        #las.rist { animation: rist .4s; }
+        @keyframes rist {
+            0%, 100% { transform: translateX(0); }
+            20%, 60% { transform: translateX(-6px); }
+            40%, 80% { transform: translateX(6px); }
         }
+        #svar { min-height: 3em; margin: 18px 0 0; font-size: 1.05rem; }
     </style>
 </head>
 <body>
-    <div class="container">
-        <h1>🎄 På tide med en spesiell kalender 🎁</h1>
-        <p>Her kommer luker med hint om hvor gavene gjemmer seg:)</p>
-        <div id="countdown">Laster nedtelling...</div>
+    <canvas id="sno"></canvas>
+    <div class="kort">
+        <div class="tre">🎄</div>
+        <h1>Rebekkas julekalender</h1>
+        <p>Dette er en helt privat julekalender, og kun Rebekka har nøkkelen 🔑</p>
+        <div id="nedtelling">&nbsp;</div>
+        <p class="liten">Er du ikke Rebekka? Prøv gjerne likevel …</p>
+        <button id="las">🔒 Åpne en luke</button>
+        <p id="svar"></p>
     </div>
 
+    <script src="sno.js"></script>
     <script>
-        const countDownDate = new Date("Dec 1, 2026 00:00:00").getTime();
+        const START = new Date(2026, 11, 1);
+        const JUL = new Date(2026, 11, 24);
 
-        const x = setInterval(function() {
-            const now = new Date().getTime();
-            const distance = countDownDate - now;
-
-            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
-            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-            const mins = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
-            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
-
-            if (distance < 0) {
-                clearInterval(x);
-                document.getElementById("countdown").innerHTML = "Kalenderen er åpen! 🎅❤️";
+        function nedtelling() {
+            const el = document.getElementById('nedtelling');
+            const igjen = START - new Date();
+            if (igjen > 0) {
+                const t = Math.floor(igjen / 36e5), m = Math.floor(igjen / 6e4) % 60, s = Math.floor(igjen / 1e3) % 60;
+                el.textContent = `${Math.floor(t / 24)}d ${t % 24}t ${m}m ${s}s til første luke`;
+            } else if (new Date() < new Date(2026, 11, 25)) {
+                const dager = Math.ceil((JUL - new Date()) / 864e5);
+                el.textContent = dager > 0 ? `${dager} dager til julaften 🎅` : 'Det er julaften! 🎅❤️';
             } else {
-                document.getElementById("countdown").innerHTML = days + "d " + hours + "t " + mins + "m " + seconds + "s ";
+                el.textContent = 'God jul og godt nytt år! ✨';
             }
-        }, 1000);
+        }
+        nedtelling();
+        setInterval(nedtelling, 1000);
+
+        const SVAR = [
+            'Nissen ristet på hodet. Du er ikke Rebekka 🎅',
+            'Skriv inn passordet: … neida, det finnes ikke noe passord her 😏',
+            'Tilgang nektet. Julegrisen vokter lukene 🐷',
+            'Fint forsøk! Men Rebekka har allerede spist pepperkakene 🍪',
+            'Alvene har sjekket listen. To ganger. Du står ikke på den 📜',
+            'Rudolf blinket rødt. Det betyr nei 🦌🔴',
+            'Hvis du er Rebekka: hvorfor er du her og ikke i appen din? 🤨',
+            'Denne knappen gjør ingenting. Men du trykket likevel ❤️',
+            'Ok, nå begynner det å bli litt flaut 🙈',
+            'Du har nå trykket så mye at nissen har flyttet deg til den slemme listen 😈',
+        ];
+        let antall = 0;
+        const las = document.getElementById('las');
+        las.addEventListener('click', () => {
+            las.classList.remove('rist'); void las.offsetWidth; las.classList.add('rist');
+            if (navigator.vibrate) navigator.vibrate(60);
+            document.getElementById('svar').textContent = SVAR[Math.min(antall++, SVAR.length - 1)];
+        });
     </script>
 </body>
 </html>

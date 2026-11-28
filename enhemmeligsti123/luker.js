@@ -1,0 +1,48 @@
+// ============================================================
+//  INNHOLDET I LUKENE — det er bare denne fila du trenger å endre
+// ============================================================
+//
+//  Hver luke kan ha:
+//    tittel:  overskriften i luka
+//    tekst:   teksten. Bruk `backticks` for tekst over flere linjer.
+//             En tom linje gir nytt avsnitt.
+//    bilde:   et bilde fra bilder-mappa, f.eks. "bilder/3.jpg"
+//             (eller flere: ["bilder/3a.jpg", "bilder/3b.jpg"])
+//    lenke:   en nettadresse som blir en knapp (f.eks. en Spotify-sang)
+//    lenketekst: teksten på knappen (valgfri)
+//
+//  Alt er valgfritt — bare tekst, bare bilde, eller begge deler.
+//  Luker du ikke har fylt ut ennå viser "Kommer snart".
+//
+//  Husk komma etter hver } og mellom hver linje inni { }!
+// ============================================================
+
+const KALENDER = {
+    aar: 2026,
+    overskrift: "Rebekkas julekalender",
+
+    luker: {
+        1: {
+            tittel: "God første desember! 🎄",
+            tekst: `Velkommen til julekalenderen din ❤️
+
+Hver dag frem til julaften åpner det seg en ny luke.
+Kos deg!`,
+        },
+
+        2: {
+            tittel: "Et minne",
+            tekst: "Husker du denne dagen?",
+            bilde: "bilder/eksempel-gave.svg",
+        },
+
+        3: {
+            tittel: "Dagens sang 🎶",
+            tekst: "Denne fikk meg til å tenke på deg.",
+            lenke: "https://open.spotify.com/",
+            lenketekst: "Hør på Spotify",
+        },
+
+        // 4: { tittel: "...", tekst: "..." },
+    },
+};
