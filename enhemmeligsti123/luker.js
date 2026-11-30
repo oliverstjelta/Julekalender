@@ -10,6 +10,16 @@
 //             (eller flere: ["bilder/3a.jpg", "bilder/3b.jpg"])
 //    lenke:   en nettadresse som blir en knapp (f.eks. en Spotify-sang)
 //    lenketekst: teksten på knappen (valgfri)
+//    hint1:   et hint som vises først når man trykker på "Vis hint 1"
+//    hint2:   et hint til — knappen dukker opp etter at hint 1 er åpnet
+//
+//  Eksempel på en luke med gåte og hint:
+//        5: {
+//            tittel: "Finn pakken! 🔍",
+//            tekst: "Jeg står stille, men går hele dagen. Hvor er jeg?",
+//            hint1: "Den tikker.",
+//            hint2: "Se på veggen i stua.",
+//        },
 //
 //  Alt er valgfritt — bare tekst, bare bilde, eller begge deler.
 //  Luker du ikke har fylt ut ennå viser "Kommer snart".
