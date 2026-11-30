@@ -33,11 +33,22 @@ const KALENDER = {
 
     luker: {
         1: {
-            tittel: "God første desember! 🎄",
+            tittel: "Oi nå var det vist desember🎄",
             tekst: `Velkommen til julekalenderen din ❤️
 
 Hver dag frem til julaften åpner det seg en ny luke.
-Kos deg!`,
+Her er en liten torturial til hvordan det funker:
+
+📸 Noen luker har bilder, sånn som her.
+
+🎶 Noen luker har en sang. Trykk på den røde knappen under for å høre.
+
+🔍 Noen dager er pakken gjemt et sted. Står du fast, kan du trykke på hint, men ikke juks!`,
+            bilde: "bilder/eksempel-gave.svg",
+            lenke: "https://www.youtube.com/shorts/vOULg1ym-l0",
+            lenketekst: "Hør dagens sang på Spotify/youtube",
+            hint1: "Her kommer en liten ledetrå.",
+            hint2: "Her kommer et veldig bra hint som avslører hvor:)",
         },
 
         2: {
