@@ -52,9 +52,10 @@ Her er en liten torturial til hvordan det funker:
         },
 
         2: {
-            tittel: "Et minne",
-            tekst: "Husker du denne dagen?",
-            bilde: "bilder/eksempel-gave.svg",
+            tittel: "Din første pakke",
+            tekst: "Du har meg allerede hjemme, men der tar jeg altfor stor plass. Nå har jeg krympet, så kan du ta meg med deg når du ut drar!",
+            hint1: "Jeg har gjemt meg i noe du bærer med deg ut døra.",
+            hint2: "Lykke til med å lete gjennom en av de tusen veskene dine!",
         },
 
         3: {
