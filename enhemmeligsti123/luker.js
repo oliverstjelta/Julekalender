@@ -59,10 +59,10 @@ Her er en liten torturial til hvordan det funker:
         },
 
         3: {
-            tittel: "Dagens sang 🎶",
-            tekst: "Denne fikk meg til å tenke på deg.",
-            lenke: "https://open.spotify.com/",
-            lenketekst: "Hør på Spotify",
+            tittel: "Lykke til på presentasjonen",
+            tekst: "Du e god som står på, Stolt av deg❤️",
+            lenke: "https://open.spotify.com/track/7eetS2lIMnmFCVl08IxwB7?si=t8m5YO_yTZSSwKSpCijOgw&utm_source=copy-link",
+            lenketekst: "Denne passe fint idag",
         },
 
         4: {
