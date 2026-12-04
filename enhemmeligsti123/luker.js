@@ -68,8 +68,8 @@ Her er en liten torturial til hvordan det funker:
         4: {
             tittel: "God morgen vennen, savne deg allerede🥰",
             tekst: "Før jeg dro fikk jeg gjemt en pakke, men denne letingen upper hakket. pakken ligger nær en felle, men nå i søppelet er denne",
-            hint1: gaven ligger bak noe,
-            hint2: du handlet dette på nett, men ikke akkuratt denne, litt skummel og creepy svart og hvitt,
+            hint1: "Gaven ligger bak noe",
+            hint2: "Du handlet dette på nett, men ikke akkuratt denne, litt skummel og creepy svart og hvitt",
             //lenketekst: "Hør på Spotify",
         },
         5: {
