@@ -73,10 +73,10 @@ Her er en liten torturial til hvordan det funker:
             //lenketekst: "Hør på Spotify",
         },
         5: {
-            tittel: "Forsinka julekalender i dag",
-            //tekst: "Denne fikk meg til å tenke på deg.",
-            //bilde: "bilder/eksempel-gave.svg",
-            //lenke: "https://open.spotify.com/",
+            tittel: "God ettermiddag vennen, håpe dagen på jobb var grei:)",
+            tekst: "Gaven er gjemt en plass du legger "klar" en viss gjennstand",
+            hint1: "Gaven ligger under noe",
+            hint2: "hvor befinner nesesprayen seg 90% av tiden?😂",
             //lenketekst: "Hør på Spotify",
         },
         6: {
