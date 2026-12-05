@@ -74,7 +74,7 @@ Her er en liten torturial til hvordan det funker:
         },
         5: {
             tittel: "God ettermiddag vennen, håpe dagen på jobb var grei:)",
-            tekst: "Gaven er gjemt en plass du legger "klar" en viss gjennstand",
+            tekst: "Gaven er gjemt en plass du legger ''klar'' en viss gjennstand",
             hint1: "Gaven ligger under noe",
             hint2: "hvor befinner nesesprayen seg 90% av tiden?😂",
             //lenketekst: "Hør på Spotify",
