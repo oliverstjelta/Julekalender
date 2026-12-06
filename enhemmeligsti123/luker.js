@@ -87,10 +87,10 @@ Her er en liten torturial til hvordan det funker:
             //lenketekst: "Hør på Spotify",
         },
         7: {
-            tittel: "App App ikkje morning enda",
-            tekst: "litt tidligt elle ka?",
-            //bilde: "bilder/eksempel-gave.svg",
-            //lenke: "https://open.spotify.com/",
+            tittel: "Næmmen e det gave 4 dager på rad?",
+            tekst: "Denne blir vanskelig å finne, hvor henn kan pakken forsvinne? Leter du godt ser du den med mindre du e blinde",
+            hint1: "Du trenger bare å se rundt om kring, kansje den kamuflerer seg litt?",
+            hint2: "hvilken farge har pakkene hatt til nå? lurer på hvilken bakgrunn som matcher grønn🫣",
             //lenketekst: "Hør på Spotify",
         },
         8: {
