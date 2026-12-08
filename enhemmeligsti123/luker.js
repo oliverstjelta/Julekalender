@@ -101,10 +101,10 @@ Her er en liten torturial til hvordan det funker:
             //lenketekst: "Hør på Spotify",
         },
         9: {
-            tittel: "Dagens sang 🎶",
-            tekst: "Denne fikk meg til å tenke på deg.",
-            //bilde: "bilder/eksempel-gave.svg",
-            //lenke: "https://open.spotify.com/",
+            tittel: "God morgen igjen vennen",
+            tekst: "Håper du er klar for å lete, gaven er en plass det blese(blåser)",
+            hint1: "Ikke direkte med vinden, den gjemmer seg ved svingen",
+            hint2: "hvor er det mat lukta må dra? gjerne gjemme røre bak et skap?",
             //lenketekst: "Hør på Spotify",
         },
         10: {
