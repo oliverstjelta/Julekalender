@@ -104,7 +104,7 @@ Her er en liten torturial til hvordan det funker:
             tittel: "God morgen igjen vennen",
             tekst: "Håper du er klar for å lete, gaven er en plass det blese(blåser)",
             hint1: "Ikke direkte med vinden, den gjemmer seg ved svingen",
-            hint2: "hvor er det mat lukta må dra? gjerne gjemme røre bak et skap?",
+            hint2: "hvor er det mat lukta må dra? gjerne gjemme røre bak skapdøra?",
             //lenketekst: "Hør på Spotify",
         },
         10: {
