@@ -94,10 +94,10 @@ Her er en liten torturial til hvordan det funker:
             //lenketekst: "Hør på Spotify",
         },
         8: {
-            tittel: "App app ikkje morning enda",
-            //tekst: "Siden du klarte den forgje så lett må denne gjemmes, synlig er den ikke og en vanlig dag vil du neppe her kikke",
-            //hint1: "synlig den ikke er, men den er ikke blandt klær, men noe annet ligger oppi hær",
-            //hint2: "varme denne lager, som plater den også lagrer",
+            tittel: "God morgen vennen, håpe du e klar for ein utfordring!",
+            tekst: "Siden du klarte den forgje så lett må denne gjemmes, synlig er den ikke og en vanlig dag vil du neppe her kikke",
+            hint1: "synlig den ikke er, men den er ikke blandt klær, men noe annet ligger oppi hær",
+            hint2: "varme denne lager, som plater den også lagrer",
             //lenketekst: "Hør på Spotify",
         },
         9: {
