@@ -115,8 +115,8 @@ Her er en liten torturial til hvordan det funker:
             //lenketekst: "Hør på Spotify",
         },
         11: {
-            tittel: "Dagens sang 🎶",
-            tekst: "Denne fikk meg til å tenke på deg.",
+            tittel: "ikkje tid for åpning enda",
+            //tekst: "Denne fikk meg til å tenke på deg.",
             //bilde: "bilder/eksempel-gave.svg",
             //lenke: "https://open.spotify.com/",
             //lenketekst: "Hør på Spotify",
