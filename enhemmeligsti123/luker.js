@@ -122,10 +122,11 @@ Her er en liten torturial til hvordan det funker:
             //lenketekst: "Hør på Spotify",
         },
         12: {
-            tittel: "Dagens sang 🎶",
-            tekst: "Denne fikk meg til å tenke på deg.",
-            //bilde: "bilder/eksempel-gave.svg",
-            //lenke: "https://open.spotify.com/",
+            tittel: "God morgen vennen, gavene er tilbake🎁",
+            tekst: "det er på tide å lete, kansje øynene du må
+            heve",
+            hint1: "over skulderhøyde gaven ligger",
+            hint2: "med utsikt til kjøkken og fryser den digger. oppå et skap den kansje ligger?",
             //lenketekst: "Hør på Spotify",
         },
         13: {
