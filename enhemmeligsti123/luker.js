@@ -123,8 +123,7 @@ Her er en liten torturial til hvordan det funker:
         },
         12: {
             tittel: "God morgen vennen, gavene er tilbake🎁",
-            tekst: "det er på tide å lete, kansje øynene du må
-            heve",
+            tekst: "det er på tide å lete, kansje øynene du må heve",
             hint1: "over skulderhøyde gaven ligger",
             hint2: "med utsikt til kjøkken og fryser den digger. oppå et skap den kansje ligger?",
             //lenketekst: "Hør på Spotify",
