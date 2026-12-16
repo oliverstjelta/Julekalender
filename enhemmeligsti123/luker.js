@@ -151,9 +151,9 @@ Her er en liten torturial til hvordan det funker:
         },
         16: {
             tittel: "WOHOOO SISTE DAG FØR HJEMREISE",
-            //tekst: "Denne fikk meg til å tenke på deg.",
-            //bilde: "bilder/eksempel-gave.svg",
-            //lenke: "https://open.spotify.com/",
+            tekst: "Så stolt av deg vennen som har stått på med hjemme eksamen! nå kan du endelig nyta juleferie å fri! Kunne ikke tenkt meg någen bedre enn deg å tilbringe juletiden med🥰 Glede meg masse til alt det koselige vi skal gjøre!.",
+            hint1: "ble ikke hjemreise i morgen alikevell, men gøy ilag skal vi få til i en smell",
+            hint2: "sørlandssenteret der kan vi dra, kjøre litt gokart og spise god mat:)",
             //lenketekst: "Hør på Spotify",
         },
         17: {
