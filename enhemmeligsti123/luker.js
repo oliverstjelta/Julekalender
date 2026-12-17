@@ -157,10 +157,10 @@ Her er en liten torturial til hvordan det funker:
             //lenketekst: "Hør på Spotify",
         },
         17: {
-            tittel: "ikke morning enda",
-            //tekst: "Denne fikk meg til å tenke på deg.",
-            //bilde: "bilder/eksempel-gave.svg",
-            //lenke: "https://open.spotify.com/",
+            tittel: "God morgen, og god ferie🤩",
+            tekst: "Woho endelig gave igjen, og denne er godt gjemt.",
+            hint1: "Denne plassen har du neppe letet før, kansje den er i området med en dør?",
+            hint2: "Rundt julepynt denne gaven er, kansje nær dine tær",
             //lenketekst: "Hør på Spotify",
         },
         18: {
