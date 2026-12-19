@@ -164,17 +164,17 @@ Her er en liten torturial til hvordan det funker:
             //lenketekst: "Hør på Spotify",
         },
         18: {
-            tittel: "God mornings, tidligt på an i dag😉",
+            tittel: "Mornings, tidligt på an i dag😉",
             tekst: "Denne blir vanskelig i dag også, her har du nok ikke tenkt å lete før",
             hint1: "denne blir ikke brukt mye, er vell mere for å møte synet",
             hint2: "juletradisjon dette er, men knuser du denne er du litt sær",
             //lenketekst: "Hør på Spotify",
         },
         19: {
-            tittel: "ikke morning enda",
-            //tekst: "Denne fikk meg til å tenke på deg.",
-            //bilde: "bilder/eksempel-gave.svg",
-            //lenke: "https://open.spotify.com/",
+            tittel: "God Morgen vennen, da var det endelih hjem!",
+            tekst: "dagens hint bir litt av det uvanlige, lete i tidligere luker du må klare",
+            hint1: "hintet er kombinasjon av Første bokstav i følgende ruter: 18 1. 2. 15. muligt du må stokke litt om",
+            hint2: "Et mysterium det var, som vi løste det ganske klart",
             //lenketekst: "Hør på Spotify",
         },
         20: {
