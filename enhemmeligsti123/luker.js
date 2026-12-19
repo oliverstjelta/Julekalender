@@ -171,14 +171,14 @@ Her er en liten torturial til hvordan det funker:
             //lenketekst: "Hør på Spotify",
         },
         19: {
-            tittel: "God Morgen vennen, da var det endelih hjem!",
-            tekst: "dagens hint bir litt av det uvanlige, lete i tidligere luker du må klare",
+            tittel: "God Morgen vennen, da var det endelig hjem!",
+            tekst: "dagens hint blir litt av det uvanlige, lete i tidligere luker du må klare",
             hint1: "hintet er kombinasjon av Første bokstav i følgende ruter: 18 1. 2. 15. muligt du må stokke litt om",
             hint2: "Et mysterium det var, som vi løste det ganske klart",
             //lenketekst: "Hør på Spotify",
         },
         20: {
-            tittel: "ikke morning enda",
+            tittel: "ikke morning enda men savne deg allerede❤️",
             //tekst: "Denne fikk meg til å tenke på deg.",
             //bilde: "bilder/eksempel-gave.svg",
             //lenke: "https://open.spotify.com/",
