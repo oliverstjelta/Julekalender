@@ -178,11 +178,11 @@ Her er en liten torturial til hvordan det funker:
             //lenketekst: "Hør på Spotify",
         },
         20: {
-            tittel: "ikke morning enda men savne deg allerede❤️",
-            //tekst: "Denne fikk meg til å tenke på deg.",
+            tittel: "God morgen vennen, kos deg masse på trejakt i dag❤️",
+            tekst: "Takk for tryggheten du gir meg i hverdagen, sette utrolig stor pris på å vite at du alltid stiller opp om det skulle vært noe! Love u❤️",
             //bilde: "bilder/eksempel-gave.svg",
-            //lenke: "https://open.spotify.com/",
-            //lenketekst: "Hør på Spotify",
+            lenke: "https://youtu.be/-AUE4ZrMItI?is=Bfw_aMf1OfVuxkff",
+            lenketekst: "Enjoy",
         },
         21: {
             tittel: "no bueno",
