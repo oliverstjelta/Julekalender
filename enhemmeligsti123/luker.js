@@ -185,8 +185,8 @@ Her er en liten torturial til hvordan det funker:
             lenketekst: "Enjoy",
         },
         21: {
-            tittel: "no bueno",
-            //tekst: "Denne fikk meg til å tenke på deg.",
+            tittel: "God morgen, endelig våkner vi igjen ilag🥰",
+            tekst: "Gaven er ikke gjemt enda så hold øye med kalenderen ut dagen",
             //bilde: "bilder/eksempel-gave.svg",
             //lenke: "https://open.spotify.com/",
             //lenketekst: "Hør på Spotify",
