@@ -186,7 +186,7 @@ Her er en liten torturial til hvordan det funker:
         },
         21: {
             tittel: "God morgen, endelig våkner vi igjen ilag🥰",
-            tekst: "Gaven er ikke gjemt enda så hold øye med kalenderen ut dagen",
+            tekst: "Ble ikke noe gave som planlagt alikevell, men ble en koselig morning og tur til kvadrat🥰 Veldig takknemlig for deg vennen. Glede meg til frieriet du har planlagt nå😂",
             //bilde: "bilder/eksempel-gave.svg",
             //lenke: "https://open.spotify.com/",
             //lenketekst: "Hør på Spotify",
