@@ -192,8 +192,8 @@ Her er en liten torturial til hvordan det funker:
             //lenketekst: "Hør på Spotify",
         },
         22: {
-            tittel: "mi amigo",
-            //tekst: "Denne fikk meg til å tenke på deg.",
+            tittel: "God morgen beste deg, ds var det juleverksted som tradisjon igjen!",
+            tekst: "Gleder meg så mye til våre fremtidige tradisjoner med våre fremtidige barm. Super takknemlig for at eg har deg å oppleva fremtiden med❤️.",
             //bilde: "bilder/eksempel-gave.svg",
             //lenke: "https://open.spotify.com/",
             //lenketekst: "Hør på Spotify",
