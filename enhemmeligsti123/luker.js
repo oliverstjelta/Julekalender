@@ -193,7 +193,7 @@ Her er en liten torturial til hvordan det funker:
         },
         22: {
             tittel: "God morgen beste deg, ds var det juleverksted som tradisjon igjen!",
-            tekst: "Gleder meg så mye til våre fremtidige tradisjoner med våre fremtidige barm. Super takknemlig for at eg har deg å oppleva fremtiden med❤️.",
+            tekst: "Gleder meg så mye til våre fremtidige tradisjoner med våre fremtidige barm. Super takknemlig for at eg har deg å oppleva fremtiden med og skape våre egne tradisjoner❤️",
             //bilde: "bilder/eksempel-gave.svg",
             //lenke: "https://open.spotify.com/",
             //lenketekst: "Hør på Spotify",
