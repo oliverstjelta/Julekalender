@@ -199,8 +199,8 @@ Her er en liten torturial til hvordan det funker:
             //lenketekst: "Hør på Spotify",
         },
         23: {
-            tittel: "whop whop",
-            //tekst: "Denne fikk meg til å tenke på deg.",
+            tittel: "Gooood morning vennen, lille julaften allerede tiden går fort!",
+            tekst: "takk for den koselige dagen i går. Dagene blir bedre med deg, takk for at du lyser opp dagene med glede og kjerlighet. Hvordan skal jeg klare meg langt vekke fra deg:/ vi får møtes ofte i en fei😂",
             //bilde: "bilder/eksempel-gave.svg",
             //lenke: "https://open.spotify.com/",
             //lenketekst: "Hør på Spotify",
