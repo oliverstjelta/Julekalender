@@ -206,11 +206,11 @@ Her er en liten torturial til hvordan det funker:
             //lenketekst: "Hør på Spotify",
         },
         24: {
-            tittel: "God jul!",
-            //tekst: "Denne fikk meg til å tenke på deg.",
+            tittel: "God jul! Plutselig var det julaften igjen, tusen takk for et fint år ilag❤️ Kunne ikke vært noen bedre person å tilbringe året med enn deg❤️",
+            tekst: "Håper julaften feiringå blir bra på Forsand, gleder meg til når vi skal feire julaften ilag❤️ og for å avslutte årets julekalender kommer det du var så giret på det du egentlig ikke skulle sett før nå😂 Denne fikk meg til å tenke på deg🥰",
             //bilde: "bilder/eksempel-gave.svg",
-            //lenke: "https://open.spotify.com/",
-            //lenketekst: "Hør på Spotify",
+            lenke: "https://open.spotify.com/track/0T5iIrXA4p5GsubkhuBIKV?si=unaNsXciRGuTAVh7ScUEgA&utm_source=copy-link",
+            lenketekst: "Får virkelig tankene på fremtiden ilag",
         },
         
     },
